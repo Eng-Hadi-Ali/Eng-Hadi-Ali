@@ -16,7 +16,7 @@
 <path d="M45 42h12l6 7h23v25h-41z" fill="none" stroke="#8BDFFF" stroke-width="2.7" stroke-linejoin="round"/>
 <text x="129" y="48" fill="#8BDFFF" font-size="19" font-weight="700" letter-spacing="1.3">PUBLIC REPOSITORIES</text>
 <text x="129" y="73" fill="#9DBECF" font-size="14" letter-spacing=".7">PUBLIC PORTFOLIO</text>
-<text x="664" y="68" fill="#F1FAFF" font-size="42" font-weight="700" text-anchor="end" font-family="Arial,Helvetica,sans-serif">4</text>
+<text x="664" y="68" fill="#F1FAFF" font-size="42" font-weight="700" text-anchor="end" font-family="Arial,Helvetica,sans-serif">5</text>
 <circle cx="672" cy="35" r="2.7" fill="#8BDFFF"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></circle>
 </g>
 <g>
@@ -26,7 +26,7 @@
 <path d="M755 37l6 13 15 2-11 10 3 15-13-7-13 7 3-15-11-10 15-2z" fill="none" stroke="#A0E1FC" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="818" y="48" fill="#A0E1FC" font-size="19" font-weight="700" letter-spacing="1.3">STARS RECEIVED</text>
 <text x="818" y="73" fill="#9DBECF" font-size="14" letter-spacing=".7">ORIGINAL REPOSITORIES</text>
-<text x="1353" y="68" fill="#F1FAFF" font-size="42" font-weight="700" text-anchor="end" font-family="Arial,Helvetica,sans-serif">2</text>
+<text x="1353" y="68" fill="#F1FAFF" font-size="42" font-weight="700" text-anchor="end" font-family="Arial,Helvetica,sans-serif">3</text>
 <circle cx="1361" cy="35" r="2.7" fill="#A0E1FC"><animate attributeName="opacity" values=".3;1;.3" dur="3.55s" repeatCount="indefinite"/></circle>
 </g>
 <g>
@@ -46,7 +46,7 @@
 <circle cx="756" cy="152" r="18" fill="none" stroke="#95D6F1" stroke-width="2.5"/><path d="M756 141v11l8 5" fill="none" stroke="#95D6F1" stroke-linecap="round" stroke-width="2.5"/>
 <text x="818" y="145" fill="#95D6F1" font-size="19" font-weight="700" letter-spacing="1.3">LATEST PUBLIC PUSH</text>
 <text x="818" y="170" fill="#9DBECF" font-size="14" letter-spacing=".7">RECENT REPOSITORY ACTIVITY</text>
-<text x="1353" y="165" fill="#F1FAFF" font-size="29" font-weight="700" text-anchor="end" font-family="Arial,Helvetica,sans-serif">07 NOV 2026</text>
+<text x="1353" y="165" fill="#F1FAFF" font-size="29" font-weight="700" text-anchor="end" font-family="Arial,Helvetica,sans-serif">17 DEC 2026</text>
 <circle cx="1361" cy="132" r="2.7" fill="#95D6F1"><animate attributeName="opacity" values=".3;1;.3" dur="4.65s" repeatCount="indefinite"/></circle>
 </g>
 </g>
